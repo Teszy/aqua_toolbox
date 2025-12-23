@@ -1,0 +1,37 @@
+name: PR Quality Checks
+on:
+  workflow_call:
+
+env:
+  # ⚠️ Important: This variable is also used by the bootstrap script to create PRs 
+  # that bypass validation (e.g., setup/update automation).
+  BYPASS_PREFIXES: "[auto-setup]"
+
+jobs:
+  pr-checks:
+    runs-on: [self-hosted, Linux, X64, ubuntu]
+    
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate PR Title
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          PR_TITLE="${{ github.event.pull_request.title }}"
+
+          for prefix in "${BYPASS_PREFIXES[@]}"; do
+            if [[ "$PR_TITLE" == "$prefix"* ]]; then
+              echo "ℹ️ Skipping Jira check for PRs with bypass prefix '$prefix': $PR_TITLE"
+              exit 0
+            fi
+          done
+
+          PR_REGEX='[A-Z]+-[0-9]+'
+          if ! echo "$PR_TITLE" | grep -Eq "$PR_REGEX"; then
+            echo "❌ PR title validation failed:"
+            echo "    Title: $PR_TITLE"
+            echo "    Expected pattern: $PR_REGEX"
+            exit 1
+          fi

@@ -1,0 +1,6 @@
+repos:
+  - repo: https://git.i.mercedes-benz.com/AQUAFuture/aqua-toolbox
+    rev: "{{VERSION}}"
+    hooks:
+      - id: branch-name
+      - id: conventional-commit

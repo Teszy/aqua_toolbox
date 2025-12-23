@@ -1,0 +1,240 @@
+{
+  "repos": [
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-DAS_from_logcollect",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-i93-Currency",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-I93-Currency",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-DAS",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-WarrantyData",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-aqua-cadp-ees",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-I69-Warranty",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-aqua-sadp-ees",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-cadp-ees-xd-das-combined-diagnosis",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Classic-XD-DAS-Preparser",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-GSSN-Repo",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future_SADP_VEDOC",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-4Q",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-Vehicle-Repo",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future_SADP_CPD",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-QUIX",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-LogCollect-Metadata-DAS-XD",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-ECU-Installation",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-SPASS2-KDM",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-DamageCode",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-SPASS2-SSL",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-Cepro",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-EXP-FlexAbo13-MRA",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-Fleetsite",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-CAC",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-WorkshopVisit",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-RSA",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-I69-Masterdata",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/aqua-data-product-tips-sadp",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/aqua-data-product-dsb",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-DECIDER-ID",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/aqua-data-product-i69-eskulab",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/CA-DP-VehicleEvent",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/aqua-data-product-intakt-sadp",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-sadp-bdd",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-cadp-bdd",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/CA-DP-CAC",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/aqua-data-product-mra-sadp",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-cadp-diagnosis-quick-test",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-ca-dp-diagnosis-monitor",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Team-Aquaman",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-export-warranty-excellence-management",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-exp-china-lm-bms",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-exp-avr",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-exp-srs",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Export_CRM_Maastricht",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-EXP-VICTOR",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-EXP-SERA",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-SADP-PF-Team-Center",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-PF-Team-Center",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/AQUA-CADP-Annual-Vehicle-Mileage",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Export-Intakt",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-sadp-diagnosis-thesaurus-masterdata",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-cadp-xd-diagnosis-additional",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-sadp-dsb",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/future-cadp-dsb",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/Future-CADP-Diagnosis-Viewer",
+      "run_bootstrap": false
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/release-manager",
+      "run_bootstrap": true
+    },
+    {
+      "url": "https://git.i.mercedes-benz.com/AQUAFuture/afh-fargate-deploy-SA-DP-VeDoc-MQS",
+      "run_bootstrap": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+- id: branch-name
+  name: Enforce branch name conventions
+  entry: scripts/hooks/branch_name.py
+  language: script
+  stages: [pre-commit]
+  always_run: true
+  pass_filenames: false
+  
+- id: conventional-commit
+  name: Check conventional commit message
+  entry: scripts/hooks/commit_msg.py
+  language: script
+  stages: [commit-msg]
+  pass_filenames: false

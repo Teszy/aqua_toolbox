@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "aqua-toolbox"
+version = "1.5.0"
+description = "Manages pre-commit hooks, enforces branch/commit conventions."
+authors = ["Balázs Teszár <balazs-miklos.teszar@t-systems.com>"]
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.11,<4.0"
+requests = ">=2.32.5,<3.0.0"
+rich = ">=14.1.0,<15.0.0"
+invoke = ">=2.2.0,<3.0.0"
+dotenv = "^0.9.9"
+
+[tool.poetry.group.dev.dependencies]
+commitizen = "^4.9.1"
+
+[tool.commitizen]
+name = "cz_conventional_commits"
+version_provider = "poetry"
+version_scheme = "semver"
+tag_format = "v$version"
+changelog_incremental = true
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
